@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>12 Stones Church — Building Faith. Restoring Hope. Transforming Lives.</title>
+  <meta name="description" content="Welcome to 12 Stones Church. We are committed to sharing the love of Jesus Christ, building strong families, and serving our community with compassion and faith." />
+  <meta name="theme-color" content="#1c1f24" />
+
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="manifest" href="/manifest.json" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="12 Stones Church" />
+  <meta property="og:description" content="Building Faith. Restoring Hope. Transforming Lives." />
+  <meta property="og:type" content="website" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+
+  <!-- ============ HEADER / NAV ============ -->
+  <header class="site-header" id="siteHeader">
+    <nav class="nav container" aria-label="Primary">
+      <a href="#home" class="brand">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="28" height="28" fill="none">
+            <path d="M16 2 L28 9 V23 L16 30 L4 23 V9 Z" stroke="currentColor" stroke-width="1.6" />
+            <path d="M16 9 L22 12.5 V19.5 L16 23 L10 19.5 V12.5 Z" fill="currentColor" opacity="0.85" />
+          </svg>
+        </span>
+        <span class="brand__name">12 Stones <em>Church</em></span>
+      </a>
+
+      <button class="nav__toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="#services">Service Times</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#give">Give</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#give" class="nav__cta">Donate</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="hero__media" aria-hidden="true"></div>
+      <div class="hero__veil" aria-hidden="true"></div>
+
+      <div class="hero__inner container">
+        <p class="hero__eyebrow reveal">A place to belong</p>
+        <h1 class="hero__title reveal">Welcome to <span>12 Stones Church</span></h1>
+        <p class="hero__subtitle reveal">Building Faith. Restoring Hope. Transforming Lives.</p>
+        <div class="hero__actions reveal">
+          <a href="#give" class="btn btn--gold">Give Online</a>
+          <a href="#contact" class="btn btn--ghost">Contact Us</a>
+        </div>
+      </div>
+
+      <a href="#services" class="hero__scroll" aria-label="Scroll to service times">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- ============ SERVICE TIMES ============ -->
+    <section class="services section" id="services">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">Join Us In Worship</p>
+          <h2 class="section__title">Service Times</h2>
+          <p class="section__lead">Whether it's your first visit or your hundredth, there's a seat saved for you.</p>
+        </div>
+
+        <div class="service-grid">
+          <article class="service-card reveal">
+            <span class="service-card__day">Sunday</span>
+            <h3 class="service-card__name">Sunday Worship</h3>
+            <p class="service-card__time">02:00 <span>PM</span></p>
+            <p class="service-card__note">A time of praise, the Word, and community.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-card__day">Wednesday</span>
+            <h3 class="service-card__name">Bible Study</h3>
+            <p class="service-card__time">7:00 <span>PM</span></p>
+            <p class="service-card__note">Mid-week teaching to grow deeper in faith.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="about section" id="about">
+      <div class="container about__grid">
+        <div class="about__visual reveal" aria-hidden="true">
+          <div class="about__image"></div>
+          <div class="about__badge">
+            <strong>12</strong>
+            <span>Stones of<br />Remembrance</span>
+          </div>
+        </div>
+
+        <div class="about__content reveal">
+          <p class="eyebrow">About Us</p>
+          <h2 class="section__title">A Family Rooted in Faith</h2>
+          <p class="about__text">
+            At 12 Stones Church, we are committed to sharing the love of Jesus Christ,
+            building strong families, and serving our community with compassion and faith.
+          </p>
+          <ul class="about__pillars">
+            <li><span aria-hidden="true">✦</span> Sharing the love of Christ</li>
+            <li><span aria-hidden="true">✦</span> Building strong families</li>
+            <li><span aria-hidden="true">✦</span> Serving with compassion</li>
+          </ul>
+          <a href="#contact" class="btn btn--dark">Plan Your Visit</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ONLINE GIVING ============ -->
+    <section class="give section" id="give">
+      <div class="give__glow" aria-hidden="true"></div>
+      <div class="container give__inner reveal">
+        <p class="eyebrow eyebrow--light">Online Giving</p>
+        <h2 class="section__title section__title--light">Support the Ministry</h2>
+        <p class="give__text">
+          Your generosity helps us reach more people, support missions, and serve our local community.
+        </p>
+        <!--
+          STRIPE PAYMENT LINK PLACEHOLDER
+          Replace the href below with your Stripe Payment Link, e.g.
+          https://buy.stripe.com/your_payment_link
+        -->
+        <a href="#" class="btn btn--gold btn--xl" id="donateButton" data-stripe-payment-link="REPLACE_WITH_STRIPE_PAYMENT_LINK" rel="noopener">
+          Donate Securely
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" aria-hidden="true">
+            <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </a>
+        <p class="give__secure">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" aria-hidden="true">
+            <rect x="4" y="10" width="16" height="11" rx="2" stroke="currentColor" stroke-width="1.6"/>
+            <path d="M8 10V7a4 4 0 0 1 8 0v3" stroke="currentColor" stroke-width="1.6"/>
+          </svg>
+          Secure giving powered by Stripe
+        </p>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="section__head reveal">
+          <p class="eyebrow">We'd Love To Hear From You</p>
+          <h2 class="section__title">Visit &amp; Contact</h2>
+          <p class="section__lead">Reach out, ask a question, or let us know you're coming.</p>
+        </div>
+
+        <div class="contact__grid">
+          <div class="contact__details reveal">
+            <ul class="contact__list">
+              <li>
+                <span class="contact__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none"><path d="M12 21s7-6.2 7-11a7 7 0 1 0-14 0c0 4.8 7 11 7 11Z" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.6"/></svg>
+                </span>
+                <div>
+                  <strong>Address</strong>
+                  <p>[ Church Street Address ]<br />[ City, State, ZIP ]</p>
+                </div>
+              </li>
+              <li>
+                <span class="contact__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none"><path d="M5 4h3l2 5-2 1.5a12 12 0 0 0 5.5 5.5L20 19v-3l-5-2-1.5 2" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+                </span>
+                <div>
+                  <strong>Phone</strong>
+                  <p><a href="tel:+10000000000">[ (000) 000-0000 ]</a></p>
+                </div>
+              </li>
+              <li>
+                <span class="contact__icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none"><rect x="3" y="5" width="18" height="14" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="m4 7 8 6 8-6" stroke="currentColor" stroke-width="1.6"/></svg>
+                </span>
+                <div>
+                  <strong>Email</strong>
+                  <p><a href="mailto:hello@12stoneschurch.org">[ hello@12stoneschurch.org ]</a></p>
+                </div>
+              </li>
+            </ul>
+
+            <!-- Netlify contact form -->
+            <form class="contact__form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="contactForm">
+              <input type="hidden" name="form-name" value="contact" />
+              <p class="contact__hp" hidden>
+                <label>Don't fill this out: <input name="bot-field" /></label>
+              </p>
+              <div class="field">
+                <label for="cf-name">Name</label>
+                <input id="cf-name" name="name" type="text" autocomplete="name" required />
+              </div>
+              <div class="field">
+                <label for="cf-email">Email</label>
+                <input id="cf-email" name="email" type="email" autocomplete="email" required />
+              </div>
+              <div class="field">
+                <label for="cf-message">Message</label>
+                <textarea id="cf-message" name="message" rows="4" required></textarea>
+              </div>
+              <button type="submit" class="btn btn--dark">Send Message</button>
+              <p class="contact__status" id="contactStatus" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+
+          <div class="contact__map reveal">
+            <!--
+              GOOGLE MAPS EMBED PLACEHOLDER
+              Replace the src below with your church's Google Maps embed URL:
+              Google Maps → Share → Embed a map → copy the iframe src.
+            -->
+            <iframe
+              title="12 Stones Church location map"
+              src="https://www.google.com/maps?q=church&output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen></iframe>
+            <p class="contact__map-note">Map placeholder — replace with your church's Google Maps embed link.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <a href="#home" class="brand brand--footer">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" width="26" height="26" fill="none">
+            <path d="M16 2 L28 9 V23 L16 30 L4 23 V9 Z" stroke="currentColor" stroke-width="1.6" />
+            <path d="M16 9 L22 12.5 V19.5 L16 23 L10 19.5 V12.5 Z" fill="currentColor" opacity="0.85" />
+          </svg>
+        </span>
+        <span class="brand__name">12 Stones <em>Church</em></span>
+      </a>
+
+      <ul class="footer__social" aria-label="Social media">
+        <li>
+          <a href="#" aria-label="Facebook" rel="noopener">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M13.5 21v-7h2.4l.4-2.8h-2.8V9.3c0-.8.3-1.4 1.5-1.4h1.4V5.4c-.7-.1-1.5-.2-2.3-.2-2.3 0-3.9 1.4-3.9 4v2.2H7.9V14h2.3v7h3.3Z"/></svg>
+          </a>
+        </li>
+        <li>
+          <a href="#" aria-label="Instagram" rel="noopener">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none"><rect x="3.5" y="3.5" width="17" height="17" rx="5" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.7"/><circle cx="17" cy="7" r="1.2" fill="currentColor"/></svg>
+          </a>
+        </li>
+        <li>
+          <a href="#" aria-label="YouTube" rel="noopener">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none"><rect x="3" y="6" width="18" height="12" rx="3.5" stroke="currentColor" stroke-width="1.7"/><path d="M11 9.5v5l4-2.5-4-2.5Z" fill="currentColor"/></svg>
+          </a>
+        </li>
+      </ul>
+
+      <p class="footer__copy">© 2026 12 Stones Church. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="/main.js" defer></script>
+</body>
+</html>

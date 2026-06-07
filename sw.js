@@ -1,7 +1,9 @@
-const CACHE_NAME = 'triumph-v1';
+const CACHE_NAME = '12stones-v1';
 
 const PRECACHE_URLS = [
   '/',
+  '/styles.css',
+  '/main.js',
   '/manifest.json',
   '/icon.svg',
   '/favicon.ico',

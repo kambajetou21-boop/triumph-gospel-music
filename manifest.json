@@ -1,13 +1,13 @@
 {
-  "name": "Triumph Music Label",
-  "short_name": "Triumph",
-  "description": "Independent music label focused on developing bold artists, building culture, and creating timeless records.",
+  "name": "12 Stones Church",
+  "short_name": "12 Stones",
+  "description": "Building Faith. Restoring Hope. Transforming Lives. Join 12 Stones Church for worship, Bible study, and community.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#000000",
-  "theme_color": "#000000",
+  "background_color": "#1c1f24",
+  "theme_color": "#1c1f24",
   "orientation": "portrait-primary",
-  "categories": ["music", "entertainment"],
+  "categories": ["lifestyle", "education"],
   "icons": [
     {
       "src": "/icon-192.png",
@@ -42,19 +42,19 @@
   "screenshots": [],
   "shortcuts": [
     {
-      "name": "Artists",
-      "url": "/artists",
-      "description": "View featured artists"
+      "name": "Service Times",
+      "url": "/#services",
+      "description": "View our worship and Bible study times"
     },
     {
-      "name": "Tickets & Merch",
-      "url": "/tickets",
-      "description": "Buy tickets and merchandise"
+      "name": "Give Online",
+      "url": "/#give",
+      "description": "Support the ministry"
     },
     {
       "name": "Contact",
       "url": "/#contact",
-      "description": "Get in touch"
+      "description": "Get in touch and plan your visit"
     }
   ]
 }
